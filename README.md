@@ -1,37 +1,36 @@
-# HW4-Web-APIs-Code-Quiz
+# Code Quiz
 
-Link to deployed site 
+This timed quiz asks multiple-choice questions about JavaScript and keeps a list of high scores.
 
+> **Context:** I made this project in 2021 as homework for the Columbia Engineering Full Stack Web Development Boot Camp (Unit 04). The boot camp supplied the assignment and some starter code. I do not maintain this project. For my current work, see [pgpguru.github.io](https://pgpguru.github.io/).
 
-## Mock-Up
+## Live demo
 
-The following animation demonstrates the application functionality:
-![A user clicks through an interactive coding quiz, then enters initials to save the high score before resetting and starting over.](/Assets/04-web-apis-homework-demo.gif))
+[https://pgpguru.github.io/fantastic-guide/](https://pgpguru.github.io/fantastic-guide/)
 
-## Acceptance Criteria
+## Functions
 
-GIVEN I am taking a code quiz
-- WHEN I click the start button THEN a timer starts and I am presented with a question [X]
-- WHEN I answer a question THEN I am presented with another question [X]
-- WHEN I answer a question incorrectly THEN time is subtracted from the clock [X]
-- WHEN all questions are answered or the timer reaches 0 THEN the game is over [X]
-- WHEN the game is over THEN I can save my initials and my score  [X]
+- Starts a 75-second timer when you click the start button.
+- Removes 10 seconds from the timer for each wrong answer.
+- Ends the quiz when you answer all questions or when the timer gets to zero. Your score is the time that is left.
+- Saves your initials and score in the browser (`localStorage`).
 
-## Grading Requirements
+## Technology
 
-- Application deployed at live URL. [X]
-- Application loads with no errors. [X]
-- GitHub repository contains application code. [X]
-- Application user experience is intuitive and easy to navigate. []
-- Application user interface style is clean and polished. []
-- Application resembles the mock-up functionality provided in the homework instructions. [x]
-- Repository has a unique name. [x]
-- Repository follows best practices for file structure and naming conventions. [x]
-- Repository follows best practices for class/id naming conventions, indentation, quality comments, etc. []
-- Repository contains multiple descriptive commit messages. [x]
-- Repository contains quality readme file with description, screenshot, and link to deployed application. [x]
-- The URL of the GitHub repository, with a unique name and a readme describing the project. [x]
+| Part | Technology |
+| --- | --- |
+| Page | HTML5, CSS3 |
+| Logic | JavaScript, Web APIs |
 
+## Open the project on your computer
 
-## Deployed Link
-https://pgpguru.github.io/fantastic-guide/
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/pgpguru/fantastic-guide.git
+   ```
+2. Go to the project folder:
+   ```bash
+   cd fantastic-guide
+   ```
+3. Open `index.html` in a web browser.
+
